@@ -1,12 +1,11 @@
 import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-
-class TemperatureConverterTest {
+class TemperatureCalculatorTest {
 
     private static final double DELTA = 0.0001;
 
-    private final TemperatureConverterTest converter = new TemperatureConverterTest();
+    private final TemperatureCalculator converter = new TemperatureCalculator();
 
     @Test
     void celsiusToFahrenheit_zeroCelsius_returns32() {

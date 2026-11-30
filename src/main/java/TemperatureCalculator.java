@@ -1,7 +1,4 @@
-/**
- * Converts temperatures between Celsius, Fahrenheit, and Kelvin.
- * Each method is independent and does not call any other method.
- */
+
 public class TemperatureCalculator {
 
     /** F = (C * 9.0 / 5.0) + 32 */
